@@ -1,6 +1,6 @@
 import { FaloMark } from "./FaloMark";
 
-const R = "https://resumax-frontend.fly.dev/en";
+const R = "https://resumaxai.com/en";
 
 const COLS = [
   {

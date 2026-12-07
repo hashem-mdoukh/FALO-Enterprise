@@ -1,6 +1,6 @@
-export const APP_URL = "https://resumax-frontend.fly.dev/en";
-export const SIGNUP_URL = "https://resumax-frontend.fly.dev/en/createaccount";
-export const TEMPLATES_URL = "https://resumax-frontend.fly.dev/en/templates";
+export const APP_URL = "https://resumaxai.com/en";
+export const SIGNUP_URL = "https://resumaxai.com/en/createaccount";
+export const TEMPLATES_URL = "https://resumaxai.com/en/templates";
 
 export type RegionId = "us" | "europass" | "gcc" | "academic";
 
